@@ -1,0 +1,47 @@
+{
+  "pipeline_version": "1.0.0",
+  "processing_timestamp": "2026-04-07T21:49:34.130919+00:00",
+  "asset_id": "high_quality_baseline_f34a54",
+  "input_metadata": {
+    "filename": "high_quality_baseline.mp4",
+    "resolution": "3840x2160",
+    "frame_rate": 59.94,
+    "total_frames": 1306,
+    "duration_seconds": 21.79,
+    "codec": "h264"
+  },
+  "metrics": {
+    "lighting": {
+      "avg_luminance": 123.99,
+      "luminance_stability_cv": 0.0269,
+      "underexposed_frame_pct": 0.0,
+      "overexposed_frame_pct": 0.0
+    },
+    "color": {
+      "avg_delta_e": 1.75,
+      "max_delta_e": 2.98,
+      "reference_mode": "golden_master"
+    },
+    "audio_sync": {
+      "offsets_ms": [],
+      "max_drift_ms": null,
+      "drift_type": "unknown"
+    },
+    "compression": {
+      "mode": "no_reference",
+      "avg_brisque_score": null,
+      "blockiness_index": 0.0195,
+      "ssim_score": null,
+      "psnr_db": null
+    }
+  },
+  "flags": [
+    "COLOR_WARNING",
+    "AUDIO_EXTRACTION_FAILED"
+  ],
+  "overall_verdict": "PASS_WITH_WARNINGS",
+  "review_payload": {
+    "flagged_frames": [],
+    "llm_labels": []
+  }
+}

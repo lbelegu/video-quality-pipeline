@@ -1,0 +1,40 @@
+# Video & Capture Quality Pipeline — Configuration
+
+sampling:
+  strategy: uniform          # uniform | keyframe | adaptive
+  frame_interval: 30         # analyze every Nth frame (for uniform mode)
+
+lighting:
+  enabled: true
+  underexposure_pixel_pct: 0.30      # flag if > this % of pixels in bottom bin
+  underexposure_hist_bin: 0.10       # bottom 10% of histogram
+  overexposure_pixel_pct: 0.30       # flag if > this % of pixels in top bin
+  overexposure_hist_bin: 0.10        # top 10% of histogram
+  stability_window_frames: 60        # rolling window for temporal stability
+  stability_cv_threshold: 0.15       # coefficient of variation threshold
+  high_variance_sigma: 2.0           # frames deviating > Nσ from mean → LLM review
+
+color:
+  enabled: true
+  reference_mode: golden_master      # golden_master | color_checker
+  reference_lab: [43.8, 5.1, 3.0]    # calibrated from high_quality_baseline.mp4
+  delta_e_pass: 1.0                  # ΔE ≤ 1 → pass
+  delta_e_warning: 3.0               # 1 < ΔE ≤ 3 → warning
+  # ΔE > 3 → alert
+
+audio_sync:
+  enabled: true
+  sync_threshold_ms: 40              # ±40ms per EBU R37
+  transient_amplitude_threshold: 0.7 # normalized amplitude for peak detection
+  min_peak_distance_ms: 200          # minimum distance between detected peaks
+
+compression:
+  enabled: true
+  mode: auto                         # auto | full_reference | no_reference
+  reference_path: null               # path to pristine source (for full-ref mode)
+  ssim_threshold: 0.92               # SSIM < this → COMPRESSION_DEGRADED
+  psnr_threshold: 30.0               # PSNR < this dB → COMPRESSION_DEGRADED
+  blockiness_threshold: 0.15         # blockiness index above this → flag
+
+pipeline:
+  version: "1.0.0"

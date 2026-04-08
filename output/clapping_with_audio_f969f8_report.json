@@ -1,0 +1,103 @@
+{
+  "pipeline_version": "1.0.0",
+  "processing_timestamp": "2026-04-07T21:48:17.185986+00:00",
+  "asset_id": "clapping_with_audio_f969f8",
+  "input_metadata": {
+    "filename": "clapping_with_audio.mp4",
+    "resolution": "1920x1080",
+    "frame_rate": 25.0,
+    "total_frames": 284,
+    "duration_seconds": 11.36,
+    "codec": "h264"
+  },
+  "metrics": {
+    "lighting": {
+      "avg_luminance": 108.18,
+      "luminance_stability_cv": 0.0099,
+      "underexposed_frame_pct": 0.0,
+      "overexposed_frame_pct": 0.0
+    },
+    "color": {
+      "avg_delta_e": 10.6,
+      "max_delta_e": 11.07,
+      "reference_mode": "golden_master"
+    },
+    "audio_sync": {
+      "offsets_ms": [
+        0.0,
+        -100.0,
+        150.0,
+        40.0,
+        -10.0
+      ],
+      "max_drift_ms": 150.0,
+      "drift_type": "progressive"
+    },
+    "compression": {
+      "mode": "no_reference",
+      "avg_brisque_score": null,
+      "blockiness_index": 0.0347,
+      "ssim_score": null,
+      "psnr_db": null
+    }
+  },
+  "flags": [
+    "COLOR_DRIFT",
+    "AUDIO_DRIFT"
+  ],
+  "overall_verdict": "FAIL",
+  "review_payload": {
+    "flagged_frames": [
+      "frame_000000.png"
+    ],
+    "llm_labels": [
+      {
+        "frame": "frame_000000.png",
+        "label": "mixed artificial/natural",
+        "confidence": 0.65
+      }
+    ],
+    "color_flagged_frames": [
+      {
+        "frame": "frame_000000.png",
+        "delta_e": 11.07
+      },
+      {
+        "frame": "frame_000030.png",
+        "delta_e": 10.51
+      },
+      {
+        "frame": "frame_000060.png",
+        "delta_e": 10.46
+      },
+      {
+        "frame": "frame_000090.png",
+        "delta_e": 10.39
+      },
+      {
+        "frame": "frame_000120.png",
+        "delta_e": 10.64
+      },
+      {
+        "frame": "frame_000150.png",
+        "delta_e": 10.57
+      },
+      {
+        "frame": "frame_000180.png",
+        "delta_e": 10.54
+      },
+      {
+        "frame": "frame_000210.png",
+        "delta_e": 10.56
+      },
+      {
+        "frame": "frame_000240.png",
+        "delta_e": 10.64
+      },
+      {
+        "frame": "frame_000270.png",
+        "delta_e": 10.63
+      }
+    ]
+  }
+}

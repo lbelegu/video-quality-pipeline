@@ -1,0 +1,259 @@
+{
+  "pipeline_version": "1.0.0",
+  "processing_timestamp": "2026-04-07T21:48:13.504214+00:00",
+  "asset_id": "blue_lighting_dark_97d657",
+  "input_metadata": {
+    "filename": "blue_lighting_dark.mp4",
+    "resolution": "3840x2160",
+    "frame_rate": 59.94,
+    "total_frames": 1481,
+    "duration_seconds": 24.71,
+    "codec": "h264"
+  },
+  "metrics": {
+    "lighting": {
+      "avg_luminance": 19.65,
+      "luminance_stability_cv": 0.6194,
+      "underexposed_frame_pct": 1.0,
+      "overexposed_frame_pct": 0.0
+    },
+    "color": {
+      "avg_delta_e": 30.55,
+      "max_delta_e": 31.65,
+      "reference_mode": "golden_master"
+    },
+    "audio_sync": {
+      "offsets_ms": [],
+      "max_drift_ms": null,
+      "drift_type": "unknown"
+    },
+    "compression": {
+      "mode": "no_reference",
+      "avg_brisque_score": null,
+      "blockiness_index": 0.0803,
+      "ssim_score": null,
+      "psnr_db": null
+    }
+  },
+  "flags": [
+    "LOW_LIGHT",
+    "UNSTABLE_LIGHTING",
+    "COLOR_DRIFT",
+    "SYNC_UNVERIFIABLE"
+  ],
+  "overall_verdict": "FAIL",
+  "review_payload": {
+    "flagged_frames": [
+      "frame_001110.png"
+    ],
+    "llm_labels": [
+      {
+        "frame": "frame_001110.png",
+        "label": "low-key dramatic",
+        "confidence": 0.82
+      }
+    ],
+    "color_flagged_frames": [
+      {
+        "frame": "frame_000000.png",
+        "delta_e": 31.11
+      },
+      {
+        "frame": "frame_000030.png",
+        "delta_e": 31.35
+      },
+      {
+        "frame": "frame_000060.png",
+        "delta_e": 31.17
+      },
+      {
+        "frame": "frame_000090.png",
+        "delta_e": 31.16
+      },
+      {
+        "frame": "frame_000120.png",
+        "delta_e": 31.31
+      },
+      {
+        "frame": "frame_000150.png",
+        "delta_e": 31.59
+      },
+      {
+        "frame": "frame_000180.png",
+        "delta_e": 31.62
+      },
+      {
+        "frame": "frame_000210.png",
+        "delta_e": 31.63
+      },
+      {
+        "frame": "frame_000240.png",
+        "delta_e": 31.65
+      },
+      {
+        "frame": "frame_000270.png",
+        "delta_e": 31.54
+      },
+      {
+        "frame": "frame_000300.png",
+        "delta_e": 31.51
+      },
+      {
+        "frame": "frame_000330.png",
+        "delta_e": 31.49
+      },
+      {
+        "frame": "frame_000360.png",
+        "delta_e": 31.48
+      },
+      {
+        "frame": "frame_000390.png",
+        "delta_e": 31.45
+      },
+      {
+        "frame": "frame_000420.png",
+        "delta_e": 31.44
+      },
+      {
+        "frame": "frame_000450.png",
+        "delta_e": 31.43
+      },
+      {
+        "frame": "frame_000480.png",
+        "delta_e": 31.41
+      },
+      {
+        "frame": "frame_000510.png",
+        "delta_e": 31.37
+      },
+      {
+        "frame": "frame_000540.png",
+        "delta_e": 31.32
+      },
+      {
+        "frame": "frame_000570.png",
+        "delta_e": 31.2
+      },
+      {
+        "frame": "frame_000600.png",
+        "delta_e": 30.76
+      },
+      {
+        "frame": "frame_000630.png",
+        "delta_e": 30.38
+      },
+      {
+        "frame": "frame_000660.png",
+        "delta_e": 30.06
+      },
+      {
+        "frame": "frame_000690.png",
+        "delta_e": 30.21
+      },
+      {
+        "frame": "frame_000720.png",
+        "delta_e": 30.06
+      },
+      {
+        "frame": "frame_000750.png",
+        "delta_e": 30.01
+      },
+      {
+        "frame": "frame_000780.png",
+        "delta_e": 29.75
+      },
+      {
+        "frame": "frame_000810.png",
+        "delta_e": 29.64
+      },
+      {
+        "frame": "frame_000840.png",
+        "delta_e": 29.74
+      },
+      {
+        "frame": "frame_000870.png",
+        "delta_e": 29.65
+      },
+      {
+        "frame": "frame_000900.png",
+        "delta_e": 29.65
+      },
+      {
+        "frame": "frame_000930.png",
+        "delta_e": 29.45
+      },
+      {
+        "frame": "frame_000960.png",
+        "delta_e": 29.52
+      },
+      {
+        "frame": "frame_000990.png",
+        "delta_e": 29.64
+      },
+      {
+        "frame": "frame_001020.png",
+        "delta_e": 29.57
+      },
+      {
+        "frame": "frame_001050.png",
+        "delta_e": 29.5
+      },
+      {
+        "frame": "frame_001080.png",
+        "delta_e": 29.58
+      },
+      {
+        "frame": "frame_001110.png",
+        "delta_e": 29.44
+      },
+      {
+        "frame": "frame_001140.png",
+        "delta_e": 29.65
+      },
+      {
+        "frame": "frame_001170.png",
+        "delta_e": 30.01
+      },
+      {
+        "frame": "frame_001200.png",
+        "delta_e": 30.14
+      },
+      {
+        "frame": "frame_001230.png",
+        "delta_e": 30.43
+      },
+      {
+        "frame": "frame_001260.png",
+        "delta_e": 30.5
+      },
+      {
+        "frame": "frame_001290.png",
+        "delta_e": 30.68
+      },
+      {
+        "frame": "frame_001320.png",
+        "delta_e": 30.59
+      },
+      {
+        "frame": "frame_001350.png",
+        "delta_e": 30.37
+      },
+      {
+        "frame": "frame_001380.png",
+        "delta_e": 30.52
+      },
+      {
+        "frame": "frame_001410.png",
+        "delta_e": 30.34
+      },
+      {
+        "frame": "frame_001440.png",
+        "delta_e": 29.55
+      },
+      {
+        "frame": "frame_001470.png",
+        "delta_e": 30.02
+      }
+    ]
+  }
+}
